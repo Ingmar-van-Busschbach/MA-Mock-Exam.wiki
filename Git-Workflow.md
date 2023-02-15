@@ -6,6 +6,7 @@ Git Workflow for Ma Mock Exam 2023.
 * Creating a new branch
 * Commiting changes
 * Creating a pull request
+* Pulling changes
 
 # Branch Types
 In github we work with the feature branch workflow. This is a system where every change is made in a separate branch to avoid merge conflicts and file corruption. Within this workflow, there are 3 categories of branches:
@@ -30,3 +31,6 @@ When your work is finished, github will list the changes you made. In the bottom
 
 # Creating a pull request
 After pushing, open github via your browser. In the repository, there should be a popup that mentions that the branch you just pushed has recent changes, and you should make a pull request for it. Press the create pull request button, which redirects you to the pull request page. At the top there is a compare option with two drop down menus. In the left menu, select develop. In the right menu, select the branch you just pushed. After that, it checks whether it is able to merge, and after that you can press the create merge request button. Once it is created, you should ask a teammate to check and merge it.
+
+# Pulling changes
+Receiving changes is very easy. Simply switch to the branch you want to receive changes of, and press the fetch origin button. It will update and tell how many changes it can pull, and then you click pull.
